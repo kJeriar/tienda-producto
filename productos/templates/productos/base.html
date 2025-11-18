@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Tienda{% endblock %}</title>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'lista_productos' %}">Productos</a> | 
+        <a href="{% url 'crear_producto' %}">Nuevo Producto</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
